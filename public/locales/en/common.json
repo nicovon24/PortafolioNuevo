@@ -34,12 +34,12 @@
     "experienceStat": "Experience",
     "projectsStat": "Projects",
     "stackFocus": "Focus & stack",
-    "intro": "AI Engineer with a full-stack background and software experience since 2023. I work at Senzary, where I led the development team and built a Model Context Protocol (MCP) server used by customers in production. I build LLM applications with validated outputs and backend access controls, and evaluate coding agents at AnyoneAI on a flexible, part-time contract. Available for full-time roles alongside my current work and freelance projects.",
+    "intro": "AI Engineer with a full-stack background and 5 years of software experience. I have worked at Senzary since January 2022, where I led the development team and built a Model Context Protocol (MCP) server used by customers in production. I build LLM applications with validated outputs and backend access controls, and evaluate coding agents at AnyoneAI on a flexible, part-time contract. Available for full-time roles alongside my current work and freelance projects.",
     "phrases": [
       "AI Engineer",
       "Full-Stack",
       "LLM apps · Agents · MCP",
-      "Software experience since 2023"
+      "5 years of professional experience"
     ],
     "eduKey": "Edu ·",
     "eduVal": "Systems Analyst"
@@ -231,7 +231,7 @@
     "items": {
       "senzary": {
         "title": "Junior Full-Stack Developer → Semi-Senior → Senior Full-Stack",
-        "date": "January 2023 - Present",
+        "date": "January 2022 - Present",
         "points": [
           "Led the full-stack team and contributed to platform growth from 3 to 10+ enterprise customers.",
           "Built an MCP server used by customers in production, with tools for devices, telemetry and alarms and tenant-level access controls.",

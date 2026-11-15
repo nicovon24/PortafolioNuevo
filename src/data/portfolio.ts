@@ -36,7 +36,7 @@ export const profile = {
   roleSecond: "Full-Stack",
   location: "Córdoba, Argentina",
   intro:
-    "AI Engineer con base full-stack y experiencia profesional desde 2023. Construyo aplicaciones con LLMs, agentes y MCP. Trabajo en Senzary, donde desarrollé un MCP usado por clientes en producción, y evalúo agentes de código en AnyoneAI con un contrato part-time.",
+    "AI Engineer con base full-stack y 5 años de experiencia profesional. Construyo aplicaciones con LLMs, agentes y MCP. Trabajo en Senzary desde enero de 2022, donde desarrollé un MCP usado por clientes en producción, y evalúo agentes de código en AnyoneAI con un contrato part-time.",
   about:
     "Desde Córdoba construyo productos full-stack e IA aplicada. Soy Senior Full-Stack en Senzary y evalúo agentes de código en AnyoneAI con un contrato part-time. En Polytics desarrollé una app de fiscalización para más de 20.000 personas; en Hermes construí el backend y la integración de agentes de una demo de equipo que obtuvo el segundo puesto en un hackathon.",
   email: "nicovon24@gmail.com",
