@@ -16,12 +16,12 @@
     "theme": "Theme"
   },
   "hero": {
-    "introShort": "With 5 years of software experience, I build full-stack products and applied AI for real-world operations. At Senzary I deliver production software, and at AnyoneAI I evaluate coding agents part-time.",
+    "introShort": "With nearly 5 years of experience, I connect enterprise customer needs with IoT and AI solutions. At Senzary I design and deliver applications, APIs and agents for real operations.",
     "greeting": "Hi, I'm",
     "stackKey": "Stack ·",
     "stackVal": "TypeScript · Java · Python",
     "roleKey": "Role ·",
-    "roleVal": "AI Engineer · Full-Stack",
+    "roleVal": "Forward Deployed Engineer · AI Engineer",
     "statusKey": "Focus ·",
     "statusVal": "LLM apps · Agents · MCP",
     "available": "Available for a full-time role",
@@ -34,12 +34,12 @@
     "experienceStat": "Experience",
     "projectsStat": "Projects",
     "stackFocus": "Focus & stack",
-    "intro": "AI Engineer with a full-stack background and 5 years of software experience. I have worked at Senzary since January 2022, where I led the development team and built a Model Context Protocol (MCP) server used by customers in production. I build LLM applications with validated outputs and backend access controls, and evaluate coding agents at AnyoneAI on a flexible, part-time contract. Available for full-time roles alongside my current work and freelance projects.",
+    "intro": "Forward Deployed Engineer and AI Engineer with nearly 5 years of experience. At Senzary I work directly with enterprise customers to discover challenges, demonstrate solutions and coordinate delivery. I built a production MCP server and Claude-powered agents for dashboards. I also evaluate coding agents at AnyoneAI part-time.",
     "phrases": [
+      "Forward Deployed Engineer",
       "AI Engineer",
-      "Full-Stack",
-      "LLM apps · Agents · MCP",
-      "5 years of professional experience"
+      "IoT · Agents · MCP",
+      "Nearly 5 years of experience"
     ],
     "eduKey": "Edu ·",
     "eduVal": "Systems Analyst"
@@ -52,16 +52,16 @@
   "about": {
     "sectionLabel": "About me",
     "eyebrow": "../About me",
-    "title": "I connect LLM features to the products around them.",
-    "descriptionP1": "I work at Senzary, where I grew from Junior Full-Stack Developer to Senior Full-Stack and led the development team. I built its MCP server, used by customers in production. I also evaluate coding agents at AnyoneAI on a part-time contract.",
-    "descriptionP2": "My work covers IoT platforms, electoral operations and applied AI. At Senzary, I helped grow the platform from 3 to 10+ enterprise customers. For Polytics, I built a poll-watching app for 20,000+ people and helped design the system that centralized 20,000+ tally sheets. In Hermes, I built the backend and agent integration for a team demo that took second place at a hackathon.",
-    "photoCaption": "AI Engineer · Full-Stack, based in Córdoba, Argentina. Available for new opportunities.",
+    "title": "I connect operational challenges with software and AI that reaches production.",
+    "descriptionP1": "At Senzary I progressed from full-stack developer to Forward Deployed Engineer. Since July 2026, I have worked directly with enterprise customers to understand needs, demonstrate solutions and coordinate delivery. I built an MCP server used by customers in production and Claude-powered agents that generate dashboards and KPIs from their requests and constraints.",
+    "descriptionP2": "My work combines IoT platforms, full-stack products and applied AI. On IoTLogIQ I led the migration from ThingsBoard to React and Node.js; for ENI I built real-time tracking for 200 people. I also built TRUBEN Control through direct customer discovery, contribute to Polytics and evaluate coding agents at AnyoneAI part-time.",
+    "photoCaption": "Forward Deployed Engineer · AI Engineer in Córdoba, Argentina. Open to new opportunities.",
     "photoCaptionFootball": "Outside of code: football, Liverpool and Argentina whenever they're playing.",
     "services": {
-      "fullstack": "Full-stack: frontend & backend",
-      "dashboards": "LLM applications, agents and MCP",
-      "industries": "Real-time systems and tenant access controls",
-      "ai": "AI is already part of my daily flow"
+      "fullstack": "Customer discovery and full-stack delivery",
+      "dashboards": "Claude agents, dashboards and MCP",
+      "industries": "Real-time IoT and customer integrations",
+      "ai": "From demos to production improvements"
     },
     "personal": {
       "starwars": {
@@ -96,9 +96,15 @@
     "groupLabel": "Technology groups"
   },
   "projects": {
-    "intro": "Selected work across industrial software, election operations and applied AI.",
-    "main": { "title": "More work", "intro": "Products and systems built for clients and personal use." },
-    "other": { "title": "Other projects", "intro": "Additional prototypes, experiments and tools." },
+    "intro": "Selected IoT, operations and applied AI solutions, from customer discovery through technical delivery.",
+    "main": {
+      "title": "More work",
+      "intro": "Products and systems built for clients and personal use."
+    },
+    "other": {
+      "title": "Other projects",
+      "intro": "Additional prototypes, experiments and tools."
+    },
     "archive": {
       "title": "Project archive",
       "intro": "Browse all {{count}} public projects, including the selected cases. Filter by type of work."
@@ -152,7 +158,7 @@
       "appfiscalizacion": {
         "case": {
           "problem": "Election teams needed an app for more than 20,000 poll watchers and a way to centralize vote-count reports on election night.",
-          "contribution": "I built the poll-watcher app and helped design the wider system that consolidated the reports.",
+          "contribution": "As part of the full-stack and AI team, I gathered requirements, designed and built the poll-watcher app, and helped design the wider system that consolidated the reports.",
           "outcome": "The system centralized more than 20,000 reports during the event, with no data loss reported. The same client work includes ¡Qué Abuso! CBA and Gabriel Bornoroni's site; their screenshots and links are available here."
         },
         "summary": "I built the app for 20,000+ poll watchers and contributed to the system that centralized 20,000+ vote-count reports on election night.",
@@ -162,25 +168,26 @@
         "description": "Two apps for the same client — Gabriel Bornoroni and Libertad Avanza Córdoba. ¡Qué Abuso! CBA: platform to report tax and bureaucratic abuses, with complaint form, evidence upload, public feed and reactions. Gabriel Bornoroni official site: campaign website with home, raffle and content sections. Full-stack: Next.js/React, TypeScript, Tailwind and Node.js + PostgreSQL."
       },
       "trashcans": {
-        "description": "IoT dashboard for real-time monitoring of smart waste containers: fill level, temperature, alerts and collection routes. Built on the Senzary platform."
+        "description": "I defined requirements, designed dashboards and built an IoT demo on the Senzary platform for smart bins: fill levels, temperature, alerts and collection routes."
       },
       "workeriq": {
-        "summary": "Personnel tracking and operational alerts for ENI. I built the React interface on IoTLogIQ, with real-time maps and views for field teams.",
-        "description": "Worker safety solution for ENI, built in React on top of the IoTLogIQ platform: real-time personnel tracking, geolocated maps, mustering, operational alerts and metric visualization for field teams."
+        "summary": "I gathered ENI's operational requirements, designed views and built a React tracking dashboard on IoTLogIQ with real-time monitoring for 200 people.",
+        "description": "For ENI's worker safety solution, I gathered requirements, designed the views and built the React dashboard on IoTLogIQ: geolocated maps, real-time tracking for 200 people, mustering, operational alerts and metrics for field teams."
       },
       "iotlogiq": {
         "case": {
-          "problem": "Industrial clients needed tailored monitoring and operations views on a shared IoT platform.",
-          "contribution": "I worked across frontend and backend and supported the move from ThingsBoard to a React and Node.js stack.",
-          "outcome": "IoTLogIQ includes AirportIQ for Jacksonville Airport, with air quality, people flow, queues and environmental dashboards. AirportIQ screenshots are in this case gallery."
+          "problem": "Industrial customers needed monitoring solutions and dashboards tailored to their operations.",
+          "contribution": "I gathered requirements, built frontend and backend, led the React and Node.js migration, and built an AI wizard that generates dashboards and KPIs from customer requests and constraints.",
+          "outcome": "My role on the product evolved from full-stack development to direct customer engagement as an FDE. The gallery shows AirportIQ, a solution built on IoTLogIQ."
         },
-        "description": "Smart Industry product built from scratch with tailored solutions for Shell, ENI, AES, IAC, Jacksonville Airport and Ternium, among others. I worked full-stack, on both frontend and backend, and supported the product migration from ThingsBoard to an in-house stack on React and Node.js. I also led AI tooling adoption across the development team. AirportIQ, built on IoTLogIQ for Jacksonville Airport, covers air quality, temperature, people counting and flow, queue management, threshold alarms, per-terminal views and measurement history. Its screenshots are in this gallery."
+        "description": "Senzary's enterprise IoT platform. I gathered industrial customer needs, designed solutions and built frontend and backend. I led the ThingsBoard migration to React and Node.js, with real-time WebSocket telemetry and role-based access. I designed and built an AI wizard that generates dashboards and KPIs from customer requests and constraints. My role evolved from full-stack development to direct customer engagement as an FDE. AirportIQ, built on the platform for Jacksonville Airport, appears in the gallery."
       },
       "cloudlab": {
         "description": "Platform for clinical laboratories aimed at streamlining the management of studies, results and patients. "
       },
       "iotarg": {
-        "description": "Full-stack IoT fleet management platform: real-time device/asset monitoring, geolocated maps, alarms, customizable drag-and-drop dashboards, and multi-client/multi-role access control. Integrates ThingsBoard as the IoT engine (telemetry, rules, entities) behind a NestJS backend exposing REST + WebSocket APIs, with a Next.js/React frontend. Built to scale across multiple clients with device hierarchies and granular role-based permissions. Currently running on ThingsBoard's free-tier plan, so some enterprise-only features are limited for now."
+        "summary": "I designed and built an IoT platform with real-time monitoring and an AI assistant that proposes dashboards from natural-language requests, with preview and explicit save.",
+        "description": "I defined the requirements and architecture for this full-stack IoT management platform. I built real-time device and asset monitoring, maps, alarms and configurable dashboards. I integrated an AI assistant that proposes dashboards from natural-language requests: users review the draft before applying it and save it explicitly. The platform combines ThingsBoard as the IoT engine, a NestJS backend with REST and WebSocket APIs and a Next.js/React frontend, with multi-client and role-based access."
       },
       "awsprep": {
         "description": "Interactive study app for the AWS Certified Cloud Practitioner exam. Maps ~80 AWS services into categories and the exam's 4 domains through a zoomable mind-map, a searchable catalog, reference architecture diagrams, and a flashcard practice mode. Fully client-side, no backend. Next.js, React, TypeScript and Tailwind CSS."
@@ -195,15 +202,20 @@
           "contribution": "I built the Java MCP client, a validated planner, deterministic numeric tables and bounded memory with privacy controls.",
           "outcome": "A personal-use research assistant; a dedicated 30-question LLM evaluation remains planned."
         },
-        "description": "Personal-use investment research assistant built with Java, Spring Boot, Spring AI, Groq and Angular 22. A validated planner gathers evidence through read-only tools from the official IOL MCP server and Finnhub. Java builds numeric tables from provider data or deterministic calculations, with sources and timestamps. I implemented the Java MCP client with OAuth/PKCE, encrypted tokens and exact-name tool allowlists, plus bounded memory and privacy controls. Regression tests cover concrete failure cases; a dedicated 30-question LLM evaluation set is planned. Code for the AI work is on frontend-and-chat."
+        "summary": "I built an AI research assistant that calls read-only MCP tools, validates its plan and presents sourced, timestamped market data.",
+        "description": "Personal-use investment research assistant built with Java, Spring Boot, Spring AI, Groq and Angular 22. I designed a validated planner that gathers evidence through read-only tools from the official IOL MCP server and Finnhub. Java builds numeric tables from provider data or deterministic calculations, always with sources and timestamps. I implemented the Java MCP client with OAuth/PKCE, encrypted tokens and exact-name tool allowlists, plus bounded memory and privacy controls. Regression tests cover concrete failure cases; a dedicated 30-question LLM evaluation set remains planned. Code for the AI work is on frontend-and-chat."
       },
       "blackfruit": {
         "summary": "Sales, production, imports and permissions management for a fruit business; online store planned.",
         "description": "BlackFruit currently manages sales, production, imports and permissions for a fruit business. The online store is planned future work, not a delivered feature. The live app requires an account."
       },
+      "truben": {
+        "summary": "Customer discovery, workflow and permission design, and ongoing modernization of a field operations app.",
+        "description": "For TRUBEN Control I gathered requirements with the customer, designed workflows and permissions, and built field operations features: tickets, scheduling, work reports, evidence, customers, fleet and inventory. I lead its modernization from a legacy deployment to Next.js and a TypeScript backend on Cloudflare D1 and R2. The migration is in progress and the repository is private."
+      },
       "aiengineering": {
-        "summary": "AI Engineering project portfolio with local prototypes for document intelligence and proposal review.",
-        "description": "A collection of practical AI Engineering projects in development. Document Intelligence explores document retrieval with verifiable citations and explicit handling of insufficient evidence. Debate and Proposal Review has a completed local MVP for examining proposals from different perspectives with human review. Other projects in the repository are planned."
+        "summary": "Local applied AI prototypes: cited document intelligence, tool-using agents and research with human review.",
+        "description": "A collection of applied AI projects. For FaroDocs, I defined requirements, designed the architecture and built document upload, passage search, conversations and cited answers; the assistant abstains when evidence is insufficient. The gallery also shows local MVPs for proposal review, repository investigation with file and commit citations, and staged research with human approval. The repository also includes a tool-using agent with execution traces and AI Evaluation Lab, a CLI for reproducible checks. These are local prototypes, without public deployments or broad model-quality claims."
       },
       "airportiq": {
         "description": "Airport operations solution built for Jacksonville Airport on top of the IoTLogIQ platform: air quality, temperature, people counting and flow, queue management and environmental monitoring. Dashboards designed for quick reading in the control room, with threshold alarms, per-terminal views and measurement history."
@@ -230,13 +242,13 @@
     "title": "Experience",
     "items": {
       "senzary": {
-        "title": "Junior Full-Stack Developer → Semi-Senior → Senior Full-Stack",
+        "title": "Junior → Semi-Senior → Senior Full-Stack → Forward Deployed Engineer",
         "date": "January 2022 - Present",
         "points": [
-          "Led the full-stack team and contributed to platform growth from 3 to 10+ enterprise customers.",
-          "Built an MCP server used by customers in production, with tools for devices, telemetry and alarms and tenant-level access controls.",
-          "Led the ThingsBoard migration to React + Node.js and built multi-tenant WebSocket streaming.",
-          "Built tracking for 200 people at ENI; introduced AI-assisted development and mentored developers."
+          "Since July 2026, I have worked with enterprise customers to discover operational challenges, demonstrate solutions and coordinate delivery of applications, APIs and integrations.",
+          "I designed and built Claude-powered agents that generate dashboards and KPIs from customer requests and constraints; I lead technical decisions and production improvements.",
+          "As a Senior developer, I led the full-stack team, built a customer-facing production MCP server and led the ThingsBoard migration to React and Node.js with multi-tenant WebSockets.",
+          "I cut dashboard load times roughly in half with indexing, caching and pagination; I delivered real-time tracking for 200 people at ENI."
         ]
       },
       "politicalFreelance": {
@@ -257,11 +269,11 @@
         ]
       },
       "anyoneai": {
-        "title": "AI Trainer Engineer · Project Nectarine",
+        "title": "Coding agent evaluation · AnyoneAI",
         "date": "August 2026 - Present",
         "points": [
-          "Build benchmark datasets and expert evaluations for coding agents and code-editing models; client: LinkedIn.",
-          "Analyze failures in real developer workflows. Contract, part-time, remote."
+          "I evaluate coding agents for a LinkedIn client on debugging, refactoring and multi-file development.",
+          "I create benchmark tasks and labeled evaluation data. Part-time, remote contract."
         ]
       }
     },
@@ -274,7 +286,7 @@
     "products": {
       "iotlogiq": {
         "name": "IoTLogIQ · platform",
-        "detail": "Smart Industry product built from scratch, with a base platform and tailored solutions per client: Shell, ENI, AES, IAC, Jacksonville Airport and Ternium, among others. I worked full-stack, leading the frontend and often the backend as well, and supported the product migration from ThingsBoard to an in-house stack on React and Node.js."
+        "detail": "On IoTLogIQ I gathered industrial customer requirements, built frontend and backend, and led the ThingsBoard migration to React and Node.js. I also designed and built an AI-assisted wizard that creates dashboards and KPIs from customer requests."
       },
       "airportiq": {
         "name": "AirportIQ · Jacksonville Airport",
@@ -282,7 +294,7 @@
       },
       "workeriq": {
         "name": "WorkerIQ · ENI",
-        "detail": "Worker safety on site: real-time personnel tracking, geolocated maps, mustering and operational alerts. Built in React on top of the platform, focused on real-time data and field readability."
+        "detail": "For ENI I gathered operational requirements, designed views and built a React tracking dashboard on IoTLogIQ with maps, alerts and real-time monitoring for 200 people."
       },
       "industry": {
         "name": "Oil & gas, energy and steel",
@@ -290,11 +302,11 @@
       },
       "trashcans": {
         "name": "TrashCans",
-        "detail": "IoT dashboard for smart waste containers: fill level, temperature, alarms and collection route management."
+        "detail": "I defined requirements, designed dashboards and built an IoT demo for smart bins: fill levels, temperature, alerts and collection routes."
       },
       "ai": {
         "name": "AI adoption across the team",
-        "detail": "Built Senzary's MCP server, used by customers in production to query devices, telemetry and alarms with tenant access control. Also introduced Claude Code and Codex in the team's development workflow."
+        "detail": "I built Senzary's production MCP server for querying devices, telemetry and alarms with tenant-level access controls. I also designed and built Claude-powered agents for dashboards and KPIs from customer requests and constraints, and introduced Claude Code and Codex to the team's workflow."
       },
       "iac": {
         "name": "DustIQ · IAC",
@@ -320,18 +332,19 @@
     "badgeAlt": "Official {{name}} badge",
     "earned": "Earned",
     "viewCredential": "View credential",
-    "credentialLabel": "View {{name}} credential on Credly (opens in a new tab)",
+    "credentialLabel": "View {{name}} credential (opens in a new tab)",
     "coursesTitle": "Courses & professional development",
     "educationTitle": "Education",
     "education": {
       "systems": "Systems Analyst",
       "henry": "Full-stack development bootcamp"
-    }
+    },
+    "otherTitle": "Additional certification"
   },
   "contact": {
     "eyebrow": "../Contact",
-    "title": "Let's talk about your engineering team.",
-    "description": "Let's talk about applied AI, LLM integrations or full-stack product development.",
+    "title": "Let's talk about your technical challenge.",
+    "description": "I can help turn operational needs into applications, integrations and applied AI solutions for your team.",
     "form": {
       "name": "Name",
       "namePlaceholder": "Your name",
@@ -347,14 +360,14 @@
   },
   "footer": {
     "downloadCv": "Download CV",
-    "tagline": "AI Engineer · Full-Stack. LLM applications, agents and MCP.",
+    "tagline": "Forward Deployed Engineer · AI Engineer. IoT solutions, agents and software for real operations.",
     "navigation": "Navigation",
     "available": "Available for a full-time role",
     "writeMe": "Email me",
     "backToTop": "Back to top"
   },
   "seo": {
-    "description": "Portfolio of Nicolás Von Muhlinen, an AI Engineer with a full-stack background based in Córdoba, Argentina. LLM applications, agents, MCP and production software."
+    "description": "Portfolio of Nicolás Von Muhlinen, a Forward Deployed Engineer and AI Engineer in Córdoba, Argentina. Enterprise IoT solutions, Claude-powered agents and a production MCP server."
   },
   "lang": {
     "toggle": "Change language"

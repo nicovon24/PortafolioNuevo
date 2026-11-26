@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUp, Download, Github, Linkedin, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { navItems, profile } from "@/data/portfolio";
+import { cvFiles, navItems, profile } from "@/data/portfolio";
 
 const iconBtn =
   "control-surface grid size-9 place-items-center rounded-full border text-accent transition-all hover:-translate-y-0.5 hover:border-accent hover:bg-accent/10";
@@ -16,11 +16,11 @@ const actionSecondary =
   "control-surface inline-flex min-h-10 items-center justify-center gap-2 rounded-full border px-5 font-mono text-mini font-bold uppercase tracking-[0.12em] text-ink transition-colors hover:border-accent hover:text-accent";
 
 export default function Footer() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const [showBackToTop, setShowBackToTop] = useState(false);
   const github = profile.socials.find((social) => social.label === "GitHub")!;
   const linkedin = profile.socials.find((social) => social.label === "LinkedIn")!;
-  const cv = profile.socials.find((social) => social.label === "CV")!;
+  const cvHref = i18n.resolvedLanguage?.startsWith("en") ? cvFiles.en : cvFiles.es;
 
   useEffect(() => {
     const updateVisibility = () => setShowBackToTop(window.scrollY > 700);
@@ -77,7 +77,7 @@ export default function Footer() {
               <a href={`mailto:${profile.email}`} className={actionPrimary}>
                 <Mail size={16} /> {t("footer.writeMe")}
               </a>
-              <a href={cv.href} target="_blank" rel="noreferrer" className={actionSecondary}>
+              <a href={cvHref} download className={actionSecondary}>
                 <Download size={16} /> {t("footer.downloadCv")}
               </a>
             </div>

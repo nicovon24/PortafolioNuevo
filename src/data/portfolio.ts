@@ -16,6 +16,28 @@ export const aiCertification = {
   credentialUrl: "https://www.credly.com/badges/89996ff2-da70-4d55-a231-f2f7daa6ead7/public_url",
 };
 
+export const cloudCertification = {
+  name: "AWS Certified Cloud Practitioner",
+  issuer: "Amazon Web Services",
+  earnedOn: "2026-11",
+  badge: "/images/certifications/aws-cloud-practitioner.png",
+  credentialUrl: "https://www.credly.com/badges/9c04a621-2ae3-4d63-9a78-308babe86051/public_url",
+};
+
+export const additionalCertifications: Array<{
+  name: string;
+  issuer: string;
+  earnedOn: string;
+  credentialUrl?: string;
+}> = [
+  {
+    name: "Associate AI Engineer for Developers",
+    issuer: "DataCamp",
+    earnedOn: "2026",
+    credentialUrl: "https://www.datacamp.com/completed/statement-of-accomplishment/track/8185667b3fd262faf1464208864066cd9d2b5aad?utm_medium=organic_social&utm_campaign=sharewidget&utm_content=soa",
+  },
+];
+
 export const professionalCourses = [
   { name: "Developing and Implementing AI Solutions", issuer: "Carnegie Mellon", completedOn: "2026-08" },
   { name: "AI Agents Fundamentals", issuer: "Hugging Face", completedOn: "2026-08" },
@@ -27,23 +49,28 @@ export const education = [
   { key: "henry", institution: "Henry", period: "2023" },
 ] as const;
 
+export const cvFiles = {
+  es: "/pdf/Nicolas_Von_Muhlinen_CV.pdf",
+  en: "/pdf/CV_Nicolas_Von_Muhlinen_EN.pdf",
+} as const;
+
 export const profile = {
   name: "NICOLAS VON MUHLINEN",
   // Nombre de pila con capitalizacion normal: usado en el hero ("Hola, soy Nicolás"),
   // separado de `name` (mayusculas, footer/alt) para no parsear/normalizar ahi.
   heroFirstName: "Nicolás",
-  roleFirst: "AI Engineer",
-  roleSecond: "Full-Stack",
+  roleFirst: "Forward Deployed Engineer",
+  roleSecond: "AI Engineer",
   location: "Córdoba, Argentina",
   intro:
-    "AI Engineer con base full-stack y 5 años de experiencia profesional. Construyo aplicaciones con LLMs, agentes y MCP. Trabajo en Senzary desde enero de 2022, donde desarrollé un MCP usado por clientes en producción, y evalúo agentes de código en AnyoneAI con un contrato part-time.",
+    "Forward Deployed Engineer y AI Engineer con casi 5 años de experiencia. En Senzary relevo necesidades de clientes empresariales, diseño soluciones IoT e IA y coordino entregas. Construí un MCP usado en producción y agentes con Claude para dashboards.",
   about:
-    "Desde Córdoba construyo productos full-stack e IA aplicada. Soy Senior Full-Stack en Senzary y evalúo agentes de código en AnyoneAI con un contrato part-time. En Polytics desarrollé una app de fiscalización para más de 20.000 personas; en Hermes construí el backend y la integración de agentes de una demo de equipo que obtuvo el segundo puesto en un hackathon.",
+    "Desde Córdoba conecto necesidades de clientes con productos e IA aplicada. Soy Forward Deployed Engineer en Senzary desde julio de 2026 y evalúo agentes de código en AnyoneAI part-time. En Polytics desarrollé una app de fiscalización para más de 20.000 personas; en Hermes construí el backend y la integración de agentes de una demo de equipo que obtuvo el segundo puesto en un hackathon.",
   email: "nicovon24@gmail.com",
   socials: [
     { label: "GitHub", href: "https://github.com/nicovon24" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/nicolas-von-muhlinen" },
-    { label: "CV", href: "/pdf/Nicolas_Von_Muhlinen_CV.pdf" },
+    { label: "CV", href: cvFiles.es },
   ],
 };
 
@@ -190,7 +217,7 @@ export type ProjectCategory = (typeof projectCategories)[number];
 
 export const projectDisplayOrder = {
   featured: ["iotlogiq", "hermes", "appfiscalizacion"],
-  main: ["fintrack", "trashcans", "workeriq", "mirador", "iotarg", "blackfruit"],
+  main: ["iotarg", "trashcans", "workeriq", "mirador", "fintrack", "truben"],
   other: ["prodeazo", "awsprep", "aiengineering"],
 } as const;
 
@@ -229,7 +256,7 @@ export const projects: PortfolioProject[] = [
     live: "https://hermes-hk.vercel.app/",
     categories: ["personal", "ai"],
     year: "2026",
-    role: "Backend · Agents",
+    role: "Backend · AI Agents",
     org: "personal",
     title: "Hermes - Agent-to-Agent - Hackathon",
     technologies: [
@@ -260,7 +287,7 @@ export const projects: PortfolioProject[] = [
     key: "trashcans",
     categories: ["iot", "work"],
     year: "2024",
-    role: "Full-stack · IoT",
+    role: "IoT · Full-stack",
     org: "senzary",
     title: "TrashCans — Senzary",
     technologies: ["Angular", "Node.js", "IoT", "Dashboards"],
@@ -333,7 +360,7 @@ export const projects: PortfolioProject[] = [
     key: "workeriq",
     categories: ["iot", "work"],
     year: "2024",
-    role: "Full-stack",
+    role: "Frontend · IoT",
     org: "senzary",
     title: "WorkerIQ — ENI · Senzary",
     technologies: ["React", "Node.js", "IoT", "Tiempo real", "Mapas", "Dashboards"],
@@ -367,12 +394,16 @@ export const projects: PortfolioProject[] = [
 
   {
     key: "iotarg",
-    categories: ["iot", "personal"],
+    categories: ["iot", "personal", "ai"],
     year: "2026",
-    role: "Full-stack",
+    role: "Full-stack · AI",
     org: "personal",
     title: "IoTArg",
     technologies: [
+      "Next.js",
+      "NestJS",
+      "ThingsBoard",
+      "Groq",
       "React.js",
       "React Query",
       "Zod",
@@ -386,17 +417,15 @@ export const projects: PortfolioProject[] = [
       "PostgreSQL",
       "Redis",
       "Docker",
-      "Thingsboard",
       "IOT",
       "Git",
     ],
     images: [
-      "/images/projects/iotarg/1.png",
       "/images/projects/iotarg/2.png",
+      "/images/projects/iotarg/1.png",
       "/images/projects/iotarg/3.png",
       "/images/projects/iotarg/4.png",
       "/images/projects/iotarg/5.png",
-      "/images/projects/iotarg/6.png",
     ],
     code: "https://github.com/nicovon24/iot_app",
     live: "https://iotarg.vercel.app/",
@@ -455,7 +484,7 @@ export const projects: PortfolioProject[] = [
     featured: true,
     categories: ["iot", "work"],
     year: "2023—2026",
-    role: "Full-stack",
+    role: "Full-stack → FDE",
     org: "senzary",
     title: "IoTLogIQ — Senzary",
     technologies: [
@@ -497,7 +526,7 @@ export const projects: PortfolioProject[] = [
     featured: true,
     categories: ["work", "freelance"],
     year: "2025",
-    role: "Full-stack",
+    role: "Full-stack · AI Engineering",
     org: "freelance",
     title: "Polytics · App Fiscalización",
     technologies: ["Next.js", "Framer Motion", "Redux Toolkit", "Vercel"],
@@ -523,6 +552,7 @@ export const projects: PortfolioProject[] = [
 
   {
     key: "blackfruit",
+    hidden: true,
     categories: ["work"],
     year: "2026",
     role: "Full-stack",
@@ -539,6 +569,23 @@ export const projects: PortfolioProject[] = [
     live: "https://blackfruit-cba.vercel.app",
   },
   {
+    key: "truben",
+    categories: ["work"],
+    year: "2026",
+    role: "FDE · End-to-end",
+    org: "client",
+    title: "TRUBEN Control",
+    technologies: ["Next.js", "TypeScript", "Cloudflare D1", "Cloudflare R2", "Nx"],
+    images: [
+      "/images/projects/truben/login.png",
+      "/images/projects/truben/calendar.png",
+      "/images/projects/truben/tickets.png",
+      "/images/projects/truben/workdays.png",
+    ],
+    privateRepo: true,
+    inDevelopment: true,
+  },
+  {
     key: "aiengineering",
     categories: ["personal", "ai"],
     year: "2026",
@@ -546,7 +593,12 @@ export const projects: PortfolioProject[] = [
     org: "personal",
     title: "AI Engineering Projects",
     technologies: ["Next.js", "TypeScript", "RAG", "LLMs"],
-    images: [],
+    images: [
+      "/images/projects/ai-engineering/document-intelligence.png",
+      "/images/projects/ai-engineering/debate-proposal-review.png",
+      "/images/projects/ai-engineering/repository-investigation-agent.png",
+      "/images/projects/ai-engineering/research-orchestrator.png",
+    ],
     code: "https://github.com/nicovon24/ai-engineering-projects-ideas",
     inDevelopment: true,
   },

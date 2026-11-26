@@ -8,7 +8,7 @@ import HeroTechCarousel from "@/components/sections/HeroTechCarousel";
 import { TECH_COLORS, TechIcon, type TechSlug } from "@/components/ui/TechIcon";
 import Button from "@/components/ui/Button";
 import { useLoaderReady } from "@/components/providers/LoaderProvider";
-import { profile } from "@/data/portfolio";
+import { cvFiles, profile } from "@/data/portfolio";
 
 const HERO_CAROUSEL: Array<{ name: string; icon: TechSlug }> = [
   { name: "React", icon: "react" },
@@ -26,12 +26,12 @@ const HERO_CAROUSEL: Array<{ name: string; icon: TechSlug }> = [
 ];
 
 export default function HeroSection() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const ready = useLoaderReady();
   const reduced = useReducedMotion();
   const github = profile.socials.find((social) => social.label === "GitHub")!;
   const linkedin = profile.socials.find((social) => social.label === "LinkedIn")!;
-  const cv = profile.socials.find((social) => social.label === "CV")!;
+  const cvHref = i18n.resolvedLanguage?.startsWith("en") ? cvFiles.en : cvFiles.es;
 
   return (
     <section id="top" className="section-bg-surface relative overflow-hidden px-page pb-12 pt-28 sm:pb-16 lg:pt-36">
@@ -76,7 +76,7 @@ export default function HeroSection() {
             <Button as="a" href="#projects" size="lg" className="gap-2 px-5 text-sm sm:px-6 sm:text-base">
               {t("hero.viewProjects")} <ArrowDown size={17} aria-hidden />
             </Button>
-            <Button as="a" href={cv.href} size="lg" variant="outline" target="_blank" rel="noreferrer" className="gap-2 px-5 text-sm sm:px-6 sm:text-base">
+            <Button as="a" href={cvHref} download size="lg" variant="outline" className="gap-2 px-5 text-sm sm:px-6 sm:text-base">
               {t("hero.cv")} <Download size={17} aria-hidden />
             </Button>
             <Button as="a" href={`mailto:${profile.email}`} size="lg" variant="outline" className="gap-2 px-5 text-sm sm:px-6 sm:text-base">

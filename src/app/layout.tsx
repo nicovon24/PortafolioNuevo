@@ -45,7 +45,7 @@ const sora = Sora({
 const themeInitScript = `(function(){try{var d=document.documentElement;var p=localStorage.getItem("theme_palette")||"red";var m=localStorage.getItem("theme_mode")||"dark";d.dataset.palette=p;d.dataset.mode=m;if(sessionStorage.getItem("loader-seen")!=="1"){d.dataset.loader="pending";}}catch(e){}})();`;
 
 export const metadata: Metadata = {
-  title: "Nicolás Von Muhlinen | AI Engineer · Full-Stack",
+  title: "Nicolás Von Muhlinen | Forward Deployed Engineer · AI Engineer",
   description: es.seo.description,
 };
 
