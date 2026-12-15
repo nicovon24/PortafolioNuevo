@@ -31,7 +31,6 @@ body .toolkit-heading { background: transparent; border: 0; }
   padding: 14px;
 }
 .toolkit-group h3 { margin: 0; font-size: 15px; font-weight: 600; }
-.toolkit-group > a { margin-top: auto; font-size: 12px; color: var(--theme-accent); }
 .toolkit-items {
   display: flex;
   flex-wrap: wrap;
@@ -41,6 +40,9 @@ body .toolkit-heading { background: transparent; border: 0; }
   margin: 0;
 }
 .toolkit-items li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-size: 12px;
   padding: 3px 8px;
   border: 1px solid var(--line);
@@ -54,3 +56,4 @@ body .toolkit-heading { background: transparent; border: 0; }
   .toolkit-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .toolkit-group { gap: 8px; padding: 12px; }
 }
+.toolkit-items img {display:block;width:16px;height:16px;flex:none;object-fit:contain}
