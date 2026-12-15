@@ -1,6 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      { source: "/", destination: "/portfolio-v2/es.html" },
+      { source: "/en", destination: "/portfolio-v2/en.html" },
+      { source: "/v2", destination: "/portfolio-v2/es.html" },
+      { source: "/v2/en", destination: "/portfolio-v2/en.html" },
+    ];
+  },
   images: {
     qualities: [75, 90, 95, 100],
   },
