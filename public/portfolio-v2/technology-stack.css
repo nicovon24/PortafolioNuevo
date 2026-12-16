@@ -41,6 +41,7 @@ body .site-header .nav-links a {
   display: inline-flex;
   align-items: center;
   min-height: 42px;
+  font-size: 13px;
   padding: 0 clamp(7px, 1vw, 14px);
   border: 1px solid transparent;
   border-radius: 10px;
@@ -54,4 +55,4 @@ body .site-header .nav-links a:is([aria-current], :hover, :focus-visible) {
   background: var(--theme-tint);
   border-color: var(--line);
 }
-.site-header .mobile-nav nav a {display: flex; align-items: center; gap: 8px}
+.site-header .mobile-nav nav a {display: flex; align-items: center; gap: 8px; font-size: 13px}
